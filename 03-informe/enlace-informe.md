@@ -1,6 +1,6 @@
 # Informe de situación del curso
 
-- **Enlace a Google Docs (cualquier persona con el enlace puede ver):**
+- **Enlace a Google Docs (cualquier persona con el enlace puede ver):https://docs.google.com/document/d/1BCV0W6TGKglnbwsEFacA_mkAJlwV2nwDOc0l7HmlC0s/edit?usp=sharing
 - **Archivo subido:** `03-informe/informe.pdf`
 
 ## Estructura obligatoria del informe (1–2 páginas)
